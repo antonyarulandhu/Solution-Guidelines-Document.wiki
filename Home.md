@@ -20,10 +20,5 @@
 ### 2.2.6 Sensor Usage
 ### 2.2.7 Sensor information
 ### 2.2.8 Space Parameters
-#### ``2.2.8.1 Without Attachment
-
-
-</body>
-
-</html>
+#### 2.2.8.1 Without Attachment
 
